@@ -60,6 +60,9 @@ const personLd = {
       })();
     </script>
     <script type="application/ld+json" set:html={JSON.stringify(personLd)} />
+    {profile.analytics.goatcounter && (
+      <script is:inline async data-goatcounter={`https://${profile.analytics.goatcounter}.goatcounter.com/count`} src="https://gc.zgo.at/count.js"></script>
+    )}
   </head>
   <body>
     <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[100] focus:rounded focus:bg-[var(--color-accent)] focus:px-3 focus:py-1.5 focus:text-white">

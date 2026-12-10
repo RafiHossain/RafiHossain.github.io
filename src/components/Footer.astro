@@ -2,6 +2,7 @@
 import Icon from './Icon.astro';
 import { profile } from '../data/profile';
 const year = new Date().getFullYear();
+const { goatcounter, showCounter, timezone } = profile.analytics;
 ---
 
 <footer class="site-footer">
@@ -24,6 +25,11 @@ const year = new Date().getFullYear();
       </li>
     </ul>
     <p class="copyright">© {year} {profile.name}</p>
+    {goatcounter && showCounter && (
+      <p class="copyright visit-counter" id="visit-counter" data-code={goatcounter} data-tz={timezone} hidden>
+        Views: <span data-total>–</span> total · <span data-today>–</span> today
+      </p>
+    )}
   </div>
 </footer>
 
@@ -39,4 +45,28 @@ const year = new Date().getFullYear();
       /* storage unavailable: the choice lasts for this page only */
     }
   });
+
+  // Public visitor counter from GoatCounter. Counts can lag by up to a few hours
+  // (GoatCounter caches them). The line stays hidden if the counts cannot be loaded.
+  const counter = document.getElementById('visit-counter');
+  if (counter) {
+    const base = `https://${counter.dataset.code}.goatcounter.com/counter/TOTAL.json`;
+    const today = new Intl.DateTimeFormat('en-CA', { timeZone: counter.dataset.tz || 'UTC' }).format(new Date());
+    const get = (url: string) =>
+      fetch(url).then((r) => {
+        if (!r.ok) throw new Error(String(r.status));
+        return r.json() as Promise<{ count: string }>;
+      });
+    // "start" alone means "from the start of this date until now"; adding the same "end" date
+    // makes GoatCounter return only a fraction of the day.
+    Promise.all([get(base), get(`${base}?start=${today}`).catch(() => ({ count: '0' }))])
+      .then(([total, day]) => {
+        counter.querySelector('[data-total]')!.textContent = total.count;
+        counter.querySelector('[data-today]')!.textContent = day.count;
+        counter.hidden = false;
+      })
+      .catch(() => {
+        /* counter disabled in GoatCounter settings, blocked, or offline: keep it hidden */
+      });
+  }
 </script>

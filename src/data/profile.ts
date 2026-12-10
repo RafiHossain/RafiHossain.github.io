@@ -53,6 +53,17 @@ export const profile = {
     orcid: 'https://orcid.org/0009-0004-0123-0163',
   },
 
+  // Visitor statistics with GoatCounter (https://www.goatcounter.com).
+  // `code` is your site code, e.g. 'rafihossain' for rafihossain.goatcounter.com.
+  // Leave it '' to turn tracking and the footer counter off.
+  // The footer counter also needs "Allow adding visitor counts on your website"
+  // switched on in GoatCounter's settings. `timezone` decides when "today" starts.
+  analytics: {
+    goatcounter: 'rafihossain',
+    showCounter: true,
+    timezone: 'America/Chicago',
+  },
+
   // Optional: put a CV at public/cv/Al_Hossain_Rafi_CV.pdf (same file name) and a
   // "CV" link appears on the contact page. With no file there, no CV link is shown.
   cvFile: '/cv/Al_Hossain_Rafi_CV.pdf',

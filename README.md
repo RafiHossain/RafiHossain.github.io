@@ -95,6 +95,10 @@ Every image in `src/assets/profile/` is used as a portrait. Each time the home p
 
 The site currently has no CV. To add one, save the PDF as `public/cv/Al_Hossain_Rafi_CV.pdf`. A "CV (PDF)" link then appears on the contact page. The link stays hidden while the file is missing, so there are never broken links.
 
+### Visitor statistics (GoatCounter)
+
+Page views are counted with [GoatCounter](https://www.goatcounter.com), which uses no cookies. Your site code is set under `analytics` in `src/data/profile.ts`; an empty code turns counting off. The footer shows "Views: N total · N today" when `showCounter` is `true` and "Allow adding visitor counts on your website" is switched on in GoatCounter's settings. The public numbers can lag by a few hours because GoatCounter caches them. Full statistics (countries, referrers, devices, per-page views) are on your GoatCounter dashboard.
+
 ### Contact links
 
 In `src/data/profile.ts`, fill in or clear the values under `links`. An empty string (`''`) hides that link everywhere. To show your phone number or postal address on the contact page, set `show: true`.
