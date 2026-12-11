@@ -18,7 +18,7 @@ export const profile = {
   location: 'Lubbock, Texas',
   locationLink: 'https://www.google.com/maps/place/Lubbock,+TX',
   // Cycled by the typing effect in the header.
-  keywords: ['UAV Remote Sensing', 'Urban Ecology', 'InSAR', 'Land Subsidence', 'GeoAI', 'Climate Hazards', 'Remote Sensing & GIS'],
+  keywords: ['UAV Remote Sensing', 'Urban Ecology', 'Species Distribution Modeling', 'InSAR', 'Land Subsidence', 'GeoAI', 'Climate Hazards', 'Remote Sensing & GIS'],
 
   // Used for <meta name="description"> and social previews.
   description:
@@ -32,8 +32,9 @@ export const profile = {
   // ...the research areas shown as bullets...
   researchAreas: [
     'UAV and Satellite Remote Sensing, GIS, Species Detection and Urban Ecology',
+    'Biodiversity Conservation, Wildlife Ecology & Management and Species Distribution Modeling',
     'InSAR, Land Subsidence and Geohazards',
-    'Climate Change, Natural Hazards and Disaster Management',
+    'Climate Change, Global Environmental Policy, Natural Hazards and Disaster Management',
     'Geospatial Machine Learning, GeoAI and Explainable AI',
     'Computational Hydrology, Groundwater and Earth System Modeling',
     'Environmental Planning, Public Health and Transportation',
@@ -78,12 +79,16 @@ export const profile = {
 export const researchInterests = [
   'UAV-based remote sensing and species detection',
   'Urban development and its effects on species and habitats',
+  'Biodiversity conservation',
+  'Wildlife ecology and management',
+  'Species distribution modeling',
   'InSAR and land subsidence',
   'Remote sensing and GIS',
   'Remote sensing of groundwater resources',
   'Groundwater modeling',
   'Computational hydrology',
   'Climate change and Earth system modeling',
+  'Global environmental policy',
   'Natural hazards and disaster management',
   'Geospatial machine learning and GeoAI',
   'Environmental planning and engineering',
