@@ -40,7 +40,7 @@ export const profile = {
   ],
   // ...and paragraphs after it.
   bioOutro: [
-    'My undergraduate thesis combined DInSAR, InSAR and explainable machine learning to quantify land subsidence in the deltaic metropolis of Khulna. I have co-authored peer-reviewed articles in *Ecological Indicators*, *Journal of Urban Management*, *PLOS ONE*, *Journal of Water and Climate Change*, *Smart Agricultural Technology* and *City and Environment Interactions*, with a further paper accepted in *Scientific Reports*.',
+    'My undergraduate thesis combined DInSAR, InSAR and explainable machine learning to quantify land subsidence in the deltaic metropolis of Khulna, and a related paper on mapping land subsidence in Khulna appears in *Natural Hazards Research*. I have also co-authored peer-reviewed articles in *Scientific Reports*, *Ecological Indicators*, *Hydrology Research*, *Physics and Chemistry of the Earth*, *Journal of Urban Management*, *PLOS ONE*, *Journal of Water and Climate Change*, *Smart Agricultural Technology* and *City and Environment Interactions*, as well as IEEE conference papers.',
     'Previously, I was a Research Assistant at the Center for Environmental Research (CER) and a GIS intern with Khulna City Corporation. My research code is available on [GitHub](https://github.com/RafiHossain).',
   ],
 

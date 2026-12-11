@@ -8,44 +8,80 @@
 #   text   one or two sentences; Markdown links work: [label](https://...),
 #          and *text* makes italics. Wrap a linked title in * * to italicise it.
 # Only add things that actually happened.
-# Dates for papers below come from Crossref (online date where available,
-# otherwise the journal issue month).
+# Dates for papers come from Crossref and OpenAlex (the date the paper appeared
+# online where known, otherwise the issue or conference month).
 # ---------------------------------------------------------------------------
+
+- id: nhr-2026
+  date: 2026-12-01
+  text: "New paper *[Coupling InSAR and explainable machine learning to map land subsidence patterns in Khulna, Bangladesh](https://doi.org/10.1016/j.nhres.2026.11.013)* is published in *Natural Hazards Research*"
+
+- id: hydrology-2026
+  date: 2026-11-16
+  text: "New paper *[A multi-stage satellite-driven hybrid framework for enhanced streamflow modeling in Bangladesh](https://doi.org/10.1016/j.hydrch.2026.100057)* is published in *Hydrology Research*"
+
+- id: pce-2026
+  date: 2026-10-09
+  text: "New paper *[Machine learning based spatial prediction of drought susceptibility in Bangladesh under climate change scenarios](https://doi.org/10.1016/j.pce.2026.104893)* is published in *Physics and Chemistry of the Earth, Parts A/B/C*"
 
 - id: cei-2026
   date: 2026-09-11
   text: "New paper *[Mapping urban expansion and land transformation in Dhaka, Bangladesh by fusing night-time lights, thermal, and spectral data via machine learning approaches](https://doi.org/10.1016/j.cacint.2026.100472)* is published in *City and Environment Interactions*"
 
+- id: ssrn-skin-cancer-2026
+  date: 2026-07-29
+  text: "Preprint *[Skin cancer detection and classification using MobileNetV2 integrated into an Android app](https://doi.org/10.2139/ssrn.6625698)* is posted on *SSRN*"
+
+- id: peccii-2026
+  date: 2026-06-01
+  text: "Conference paper *[Machine learning-based analysis of seasonal urban heat island and land use transitions in Bangladesh](https://doi.org/10.1109/PECCII70991.2026.11661916)* is published in the proceedings of *PECCII 2026*"
+
+- id: cei-ufz-2026
+  date: 2026-05-27
+  text: "New paper *[A graph clustering neural network framework for mapping urban functional zones in a fast-evolving urban landscape of Bangladesh](https://doi.org/10.1016/j.cacint.2026.100401)* is published in *City and Environment Interactions*"
+
+- id: scirep-2026
+  date: 2026-04-26
+  text: "New paper *[A hybrid artificial neural network-random forest model for enhanced wet bulb temperature prediction in arid urban environments](https://doi.org/10.1038/s41598-026-43644-z)* is published in *Scientific Reports*"
+
+- id: ssrn-thesis-2026
+  date: 2026-04-24
+  text: "My undergraduate thesis, *[Optimized geohazard monitoring: DInSAR, InSAR, and explainable machine learning for land subsidence in Bangladesh](https://doi.org/10.2139/ssrn.6625860)*, is posted as a preprint on *SSRN*"
+
+- id: qpain-2026
+  date: 2026-04-16
+  text: "Two conference papers, *[Advancing diabetes prediction: Explainable AI for enhanced clinical insights](https://doi.org/10.1109/QPAIN69676.2026.11546304)* and *[State-of-the-art deep learning architectures for brain tumor segmentation: A review](https://doi.org/10.1109/QPAIN69676.2026.11546489)*, are published in the proceedings of *IEEE QPAIN 2026*"
+
 - id: jwcc-2026
   date: 2026-02-11
   text: "New paper *[Natural spring-based water potential in Bangladesh using ensemble machine learning algorithms](https://doi.org/10.2166/wcc.2026.210)* is published in *Journal of Water and Climate Change*"
-
-- id: atech-2025
-  date: 2025-12-01
-  text: "New paper *[Machine learning integrated approach for modeling crop production in Bangladesh](https://doi.org/10.1016/j.atech.2025.101403)* is published in *Smart Agricultural Technology*"
 
 - id: plos-2025
   date: 2025-11-05
   text: "New paper *[Predicting coastal erosion susceptibility in Bangladesh under climate scenario via machine learning techniques](https://doi.org/10.1371/journal.pone.0334347)* is published in *PLOS ONE*"
 
-- id: ecolind-2025
-  date: 2025-07-01
-  text: "New paper *[Mapping climate change induced forest fire susceptibility using tree-based machine learning algorithms in Bangladesh](https://doi.org/10.1016/j.ecolind.2025.113657)* is published in *Ecological Indicators*"
+- id: atech-2025
+  date: 2025-09-01
+  text: "New paper *[Machine learning integrated approach for modeling crop production in Bangladesh](https://doi.org/10.1016/j.atech.2025.101403)* is published in *Smart Agricultural Technology*"
 
-- id: jum-2025
-  date: 2025-06-01
-  text: "New paper *[Assessment of urban expansion susceptibility in major urban units of Bangladesh leveraging machine learning and geostatistical approach](https://doi.org/10.1016/j.jum.2024.11.011)* is published in *Journal of Urban Management*"
+- id: ecolind-2025
+  date: 2025-05-30
+  text: "New paper *[Mapping climate change induced forest fire susceptibility using tree-based machine learning algorithms in Bangladesh](https://doi.org/10.1016/j.ecolind.2025.113657)* is published in *Ecological Indicators*"
 
 - id: burp-2025
   date: 2025-02-01
   text: "Completed the Bachelor of Urban and Regional Planning (B.URP) at *Khulna University of Engineering & Technology* with the thesis *Optimized geohazard monitoring: A DInSAR, InSAR, and explainable machine learning approach for land subsidence quantification in the deltaic metropolis of Bangladesh*"
+
+- id: jum-2024
+  date: 2024-12-06
+  text: "New paper *[Assessment of urban expansion susceptibility in major urban units of Bangladesh leveraging machine learning and geostatistical approach](https://doi.org/10.1016/j.jum.2024.11.011)* is published in *Journal of Urban Management*"
 
 - id: kcc-2024
   date: 2024-10-01
   text: "Joined *Khulna City Corporation* as a GIS intern on a city road construction project and built a spatial vegetation database"
 
 - id: ecolind-2024
-  date: 2024-09-01
+  date: 2024-06-25
   text: "New paper *[Data driven forest fire susceptibility mapping in Bangladesh](https://doi.org/10.1016/j.ecolind.2024.112264)* is published in *Ecological Indicators*"
 
 - id: iccesd-2024

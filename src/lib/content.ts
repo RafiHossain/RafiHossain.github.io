@@ -46,6 +46,16 @@ export function newsDate(d: Date) {
   return d.getUTCDate() === 1 ? `${m}/${y}` : `${m}/${d.getUTCDate()}/${y}`;
 }
 
+/** Short venue name for lists: `venueShort` if given, else the venue up to its first comma. */
+export function venueLabel(p: Publication) {
+  return p.data.venueShort ?? p.data.venue.split(',')[0];
+}
+
+/** Text for the cover-style badge: `venueShort` without its year, else the venue's initials. */
+export function venueBadge(p: Publication) {
+  return p.data.venueShort ? p.data.venueShort.replace(/\s*\d{4}$/, '') : venueInitials(p.data.venue);
+}
+
 /** Initials of a venue name for the publication badge, e.g. "Ecological Indicators" -> "EI". */
 export function venueInitials(venue: string) {
   const skip = new Set(['of', 'and', 'the', 'for', 'on', 'in', '&']);

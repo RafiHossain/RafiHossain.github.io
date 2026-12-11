@@ -4,7 +4,7 @@ import PageLayout from '../layouts/PageLayout.astro';
 import ResearchItem from '../components/ResearchItem.astro';
 import { researchInterests, skills } from '../data/profile';
 import { collaborators, ongoing, themes } from '../data/research';
-import { getProjects, getPublications } from '../lib/content';
+import { getProjects, getPublications, venueLabel } from '../lib/content';
 
 const pubs = await getPublications();
 const byId = new Map(pubs.map((p) => [p.id, p]));
@@ -35,7 +35,7 @@ const academic = rendered.filter(({ p }) => p.data.category === 'academic');
                   {p.data.doi ? <em><a href={`https://doi.org/${p.data.doi}`}>{p.data.title}</a></em> : <em>{p.data.title}</em>}
                   {' '}
                   <span class="muted">
-                    ({p.data.status === 'published' ? <>{p.data.venue.split(',')[0]}{p.data.year && `, ${p.data.year}`}</> : p.data.status === 'accepted' ? <>{p.data.venue}, accepted</> : p.data.status === 'in-preparation' ? 'in preparation' : 'submitted'})
+                    ({p.data.status === 'published' ? <>{venueLabel(p)}{p.data.year && `, ${p.data.year}`}</> : p.data.status === 'accepted' ? <>{venueLabel(p)}, accepted</> : p.data.status === 'in-preparation' ? 'in preparation' : 'submitted'})
                   </span>
                 </li>
               ))}

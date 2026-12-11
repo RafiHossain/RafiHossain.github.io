@@ -42,7 +42,8 @@ Copy an existing block in `src/content/publications.yaml` and change the values:
   pages: "101234"
   doi: 10.xxxx/xxxxx             # without https://doi.org/
   pdf: /papers/my-new-paper.pdf  # optional; put the file in public/papers/
-  type: journal                  # journal | conference | thesis
+  venueShort: Short Name 2026    # optional: label for badges/lists (useful for long conference names)
+  type: journal                  # journal | conference | preprint | thesis
   status: published              # published | accepted | under-review | submitted | in-preparation
   selected: true                 # show on the home page
 ```

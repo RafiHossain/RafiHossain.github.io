@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------------
-// Research themes on the Research page.
+// Research themes and current research on the home and R&D pages.
 // `publications` lists ids from src/content/publications.yaml; those papers are
 // shown under the theme automatically.
 // ---------------------------------------------------------------------------
@@ -15,7 +15,7 @@ export const ongoing = [
   },
   {
     title: 'Optimized geohazard monitoring: A DInSAR, InSAR, and explainable machine learning approach for land subsidence quantification in the deltaic metropolis of Bangladesh',
-    description: 'Undergraduate thesis, Department of Urban and Regional Planning, KUET (Supervisor: Mafrid Haydar)',
+    description: 'Undergraduate thesis, Department of Urban and Regional Planning, KUET (Supervisor: Mafrid Haydar). [Preprint on SSRN](https://doi.org/10.2139/ssrn.6625860); related paper in [*Natural Hazards Research*](https://doi.org/10.1016/j.nhres.2026.11.013).',
     role: 'B.URP Thesis',
     period: '2025',
   },
@@ -26,27 +26,27 @@ export const themes = [
   {
     title: 'Land subsidence and InSAR',
     text: 'Measuring ground deformation in the deltaic city of Khulna with DInSAR and InSAR time series, and explaining its drivers and spatial susceptibility with interpretable machine learning. This was the focus of my undergraduate thesis.',
-    publications: ['thesis-burp', 'sub-insar-xai-subsidence', 'sub-dinsar-subsidence'],
+    publications: ['insar-xai-nhr-2026', 'thesis-burp', 'sub-dinsar-subsidence'],
   },
   {
     title: 'Climate-related hazard susceptibility',
     text: 'Data-driven susceptibility mapping of forest fire, coastal erosion, floods, drought and thunderstorms in Bangladesh, including projections under future climate scenarios, using remote sensing predictors and ensemble machine learning.',
-    publications: ['forest-fire-2024', 'forest-fire-climate-2025', 'coastal-erosion-2025', 'sub-coastal-flood', 'sub-flood-backscatter', 'sub-drought-climate', 'sub-drought-sar', 'sub-thunderstorm'],
+    publications: ['drought-pce-2027', 'forest-fire-climate-2025', 'coastal-erosion-2025', 'forest-fire-2024', 'sub-coastal-flood', 'sub-flood-backscatter', 'sub-drought-sar', 'sub-thunderstorm'],
   },
   {
-    title: 'Urban growth and land transformation',
-    text: 'Modeling where cities expand and how land use changes, by combining night-time lights, thermal and spectral imagery with machine learning and geostatistics.',
-    publications: ['urban-expansion-jum-2025', 'dhaka-urban-expansion-2026', 'wet-bulb-scirep-2026', 'sub-urban-functional-zones'],
+    title: 'Urban growth, land transformation and urban climate',
+    text: 'Modeling where cities expand, how land use and urban functions change, and how urban heat and humidity respond, by combining night-time lights, thermal and spectral imagery with machine learning, graph neural networks and geostatistics.',
+    publications: ['dhaka-urban-expansion-2026', 'urban-functional-zones-2026', 'wet-bulb-scirep-2026', 'uhi-peccii-2026', 'urban-expansion-jum-2025'],
   },
   {
-    title: 'Water, agriculture and ecosystems',
-    text: 'Assessing natural spring-based water potential, crop production and soil erosion impacts on ecosystem services, linked to my interest in remote sensing of groundwater resources and groundwater modeling.',
-    publications: ['spring-water-potential-2026', 'crop-production-2025', 'sub-soil-erosion', 'iccesd-deforestation-2024', 'iccesd-resource-management-2024'],
+    title: 'Hydrology, water resources and ecosystems',
+    text: 'Satellite-driven streamflow modeling, natural spring-based water potential, crop production and soil erosion impacts on ecosystem services, linked to my interest in computational hydrology and groundwater.',
+    publications: ['streamflow-hydrology-2026', 'spring-water-potential-2026', 'crop-production-2025', 'sub-soil-erosion', 'iccesd-deforestation-2024', 'iccesd-resource-management-2024'],
   },
   {
-    title: 'Transportation, environment and public health',
-    text: 'Field-based studies of traffic congestion, intersection performance and road-side pollution, and of public health, carried out through coursework and with the Center for Environmental Research.',
-    publications: ['sub-od-traffic-congestion', 'prep-intersection-signalization', 'prep-road-pollutants', 'sub-diabetes-xai'],
+    title: 'Transportation, public health and AI for health',
+    text: 'Field-based studies of traffic congestion, intersection performance and road-side pollution, together with explainable and deep learning methods for clinical prediction and medical imaging.',
+    publications: ['diabetes-xai-qpain-2026', 'brain-tumor-qpain-2026', 'skin-cancer-ssrn-2026', 'sub-od-traffic-congestion', 'prep-intersection-signalization', 'prep-road-pollutants'],
   },
 ];
 

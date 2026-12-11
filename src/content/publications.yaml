@@ -8,36 +8,53 @@
 #             "Haydar, M.; Rafi, A. H.; Sadia, H."
 #             Your own name is bolded automatically when it matches "Rafi, A. H."
 #   year      publication year (leave out for submitted work)
-#   venue     journal, conference or institution
+#   venue     journal, conference, preprint server or institution
+#   venueShort  optional short name for badges and lists, e.g. "IEEE QPAIN 2026"
 #   volume, issue, pages   optional
 #   doi       DOI only, without https://doi.org/  (optional)
 #   url       other link if there is no DOI (optional)
 #   pdf       path under public/, e.g. /papers/my-paper.pdf (optional)
-#   type      journal | conference | thesis
+#   type      journal | conference | preprint | thesis
 #   status    published | accepted | under-review | submitted | in-preparation
 #   selected  true to show on the home page
+#
+# Published entries were checked against Crossref (December 2026), which matches
+# the Google Scholar profile. Years follow the journal issue Crossref records.
 # ---------------------------------------------------------------------------
 
-# ---------- Published / accepted journal articles (metadata checked against Crossref) ----------
+# ---------- Journal articles ----------
 
-- id: wet-bulb-scirep-2026
-  title: A hybrid artificial neural network–random forest model for enhanced wet bulb temperature prediction in arid urban environments
-  authors: "Al Kafy, A.; Rafi, A. H.; Alsulamy, S.; Shohan, A. A. A.; Al Baky, A.; Bahiru, T. K."
-  year: 2026
-  venue: Scientific Reports
+- id: drought-pce-2027
+  title: Machine learning based spatial prediction of drought susceptibility in Bangladesh under climate change scenarios
+  authors: "Chakraborty, S.; Haydar, M.; Khan, A. A.; Rafi, A. H.; Hosan, S."
+  year: 2027
+  venue: "Physics and Chemistry of the Earth, Parts A/B/C"
+  volume: "145"
+  pages: "104893"
+  doi: 10.1016/j.pce.2026.104893
   type: journal
-  status: accepted
+  status: published
+  selected: false
+
+- id: insar-xai-nhr-2026
+  title: Coupling InSAR and explainable machine learning to map land subsidence patterns in Khulna, Bangladesh
+  authors: "Haydar, M.; Rafi, A. H.; Hosan, S."
+  year: 2026
+  venue: Natural Hazards Research
+  doi: 10.1016/j.nhres.2026.11.013
+  type: journal
+  status: published
   selected: true
 
-- id: spring-water-potential-2026
-  title: Natural spring-based water potential in Bangladesh using ensemble machine learning algorithms
-  authors: "Hosan, S.; Haydar, M.; Rafi, A. H.; Rokim, M."
+- id: streamflow-hydrology-2026
+  title: A multi-stage satellite-driven hybrid framework for enhanced streamflow modeling in Bangladesh
+  authors: "Haydar, M.; Parveg, K. T.; Ferdous, J.; Hosan, S.; Rafi, A. H."
   year: 2026
-  venue: Journal of Water and Climate Change
-  volume: "17"
-  issue: "2"
-  pages: 213–244
-  doi: 10.2166/wcc.2026.210
+  venue: Hydrology Research
+  volume: "57"
+  issue: "11"
+  pages: "100057"
+  doi: 10.1016/j.hydrch.2026.100057
   type: journal
   status: published
   selected: true
@@ -53,6 +70,43 @@
   type: journal
   status: published
   selected: false
+
+- id: wet-bulb-scirep-2026
+  title: A hybrid artificial neural network–random forest model for enhanced wet bulb temperature prediction in arid urban environments
+  authors: "Al Kafy, A.; Rafi, A. H.; Alsulamy, S.; Shohan, A. A. A.; Al Baky, A.; Bahiru, T. K."
+  year: 2026
+  venue: Scientific Reports
+  volume: "16"
+  pages: "17149"
+  doi: 10.1038/s41598-026-43644-z
+  type: journal
+  status: published
+  selected: true
+
+- id: urban-functional-zones-2026
+  title: A graph clustering neural network framework for mapping urban functional zones in a fast-evolving urban landscape of Bangladesh
+  authors: "Haydar, M.; Hosan, S.; Rafi, A. H.; Khan, M. K. H.; Mahee, S. M."
+  year: 2026
+  venue: City and Environment Interactions
+  volume: "30"
+  pages: "100401"
+  doi: 10.1016/j.cacint.2026.100401
+  type: journal
+  status: published
+  selected: false
+
+- id: spring-water-potential-2026
+  title: Natural spring-based water potential in Bangladesh using ensemble machine learning algorithms
+  authors: "Hosan, S.; Haydar, M.; Rafi, A. H.; Rokim, M."
+  year: 2026
+  venue: Journal of Water and Climate Change
+  volume: "17"
+  issue: "2"
+  pages: 213–244
+  doi: 10.2166/wcc.2026.210
+  type: journal
+  status: published
+  selected: true
 
 - id: coastal-erosion-2025
   title: Predicting coastal erosion susceptibility in Bangladesh under climate scenario via machine learning techniques
@@ -117,11 +171,48 @@
 
 # ---------- Conference papers ----------
 
+- id: uhi-peccii-2026
+  title: Machine learning-based analysis of seasonal urban heat island and land use transitions in Bangladesh
+  authors: "Parveg, K. T.; Ferdous, J.; Rafi, A. H.; Haydar, M."
+  year: 2026
+  venue: 2026 International Conference on Power, Electronics, Communications, Computing, and Intelligent Infrastructure (PECCII)
+  venueShort: PECCII 2026
+  pages: 1–6
+  doi: 10.1109/PECCII70991.2026.11661916
+  type: conference
+  status: published
+  selected: false
+
+- id: diabetes-xai-qpain-2026
+  title: "Advancing diabetes prediction: Explainable artificial intelligence (XAI) for enhanced clinical insights"
+  authors: "Hossain, M.; Rafi, A. H.; Haydar, M."
+  year: 2026
+  venue: "2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence & Networking (QPAIN)"
+  venueShort: IEEE QPAIN 2026
+  pages: 1–6
+  doi: 10.1109/QPAIN69676.2026.11546304
+  type: conference
+  status: published
+  selected: false
+
+- id: brain-tumor-qpain-2026
+  title: "State-of-the-art deep learning architectures for brain tumor segmentation: A review"
+  authors: "Hossain, M.; Rafi, A. H.; Mahi, U. N."
+  year: 2026
+  venue: "2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence & Networking (QPAIN)"
+  venueShort: IEEE QPAIN 2026
+  pages: 1–5
+  doi: 10.1109/QPAIN69676.2026.11546489
+  type: conference
+  status: published
+  selected: false
+
 - id: iccesd-deforestation-2024
   title: Carbon consequences of deforestation in Khagrachhari of Chittagong Hill Tracts — A GIS and remote sensing approach
   authors: "Rahman, M.; Haque, T.; Rakhi, T. J.; Rafi, A. H.; Oishi, S. I."
   year: 2024
   venue: 7th International Conference on Civil Engineering for Sustainable Development (ICCESD 2024), KUET, Khulna, Bangladesh
+  venueShort: ICCESD 2024
   url: https://www.researchgate.net/publication/379130772
   type: conference
   status: published
@@ -132,19 +223,28 @@
   authors: "Rimi, R. A.; Rafi, A. H.; Sultana, J."
   year: 2024
   venue: 7th International Conference on Civil Engineering for Sustainable Development (ICCESD 2024), KUET, Khulna, Bangladesh
+  venueShort: ICCESD 2024
   url: https://www.researchgate.net/publication/379237772
   type: conference
   status: published
   selected: false
 
-# ---------- Submitted / under review (as listed on the previous portfolio) ----------
+# ---------- Preprints ----------
+
+- id: skin-cancer-ssrn-2026
+  title: Skin cancer detection and classification using MobileNetV2 integrated into an Android app
+  authors: "Hossain, M.; Hossain, N.; Rafi, A. H.; Habib, M. A."
+  year: 2026
+  venue: SSRN preprint
+  venueShort: SSRN
+  doi: 10.2139/ssrn.6625698
+  type: preprint
+  status: published
+  selected: false
+
+# ---------- Submitted / under review (as listed on the CV) ----------
 # Update the status and add authors/DOI when a decision arrives.
 
-- id: sub-insar-xai-subsidence
-  title: Coupling InSAR and explainable machine learning to assess land subsidence in a deltaic metropolitan of Bangladesh
-  venue: Applied Computing and Geosciences
-  type: journal
-  status: submitted
 - id: sub-dinsar-subsidence
   title: Optimized quantification of land subsidence using DInSAR and InSAR techniques in deltaic metropolitan of Bangladesh
   venue: "Remote Sensing Applications: Society and Environment"
@@ -165,25 +265,10 @@
   venue: Environmental Monitoring and Assessment
   type: journal
   status: submitted
-- id: sub-drought-climate
-  title: Machine learning based spatial prediction of drought susceptibility in Bangladesh under climate change scenario
-  venue: Physics and Chemistry of the Earth
-  type: journal
-  status: submitted
 - id: sub-soil-erosion
   title: Investigating the impact of soil erosion on ecosystem services in Bangladesh
   venue: Soil & Tillage Research
   type: journal
-  status: submitted
-- id: sub-urban-functional-zones
-  title: Application of graph clustering and neural networks for mapping urban functional zones within a rapid urbanization region in Bangladesh
-  venue: Journal of Urban Management
-  type: journal
-  status: submitted
-- id: sub-diabetes-xai
-  title: "Advancing diabetes prediction: Explainable artificial intelligence (XAI) for enhanced clinical insights"
-  venue: IEEE Xplore
-  type: conference
   status: submitted
 - id: sub-flood-backscatter
   title: Optimized mapping of flood dynamics using backscatter analysis and machine learning in Bangladesh
@@ -211,7 +296,8 @@
 - id: thesis-burp
   title: "Optimized geohazard monitoring: A DInSAR, InSAR, and explainable machine learning approach for land subsidence quantification in the deltaic metropolis of Bangladesh"
   authors: "Rafi, A. H."
-  venue: Undergraduate thesis, Department of Urban and Regional Planning, Khulna University of Engineering & Technology
+  venue: Undergraduate thesis, Department of Urban and Regional Planning, Khulna University of Engineering & Technology (preprint on SSRN)
+  doi: 10.2139/ssrn.6625860
   type: thesis
   status: published
   selected: false
